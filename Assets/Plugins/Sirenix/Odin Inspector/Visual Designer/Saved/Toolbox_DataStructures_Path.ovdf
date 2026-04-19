@@ -1,0 +1,17 @@
+OVDF v1.1
+Toolbox.DataStructures.Path, Assembly-CSharp
+MetaGuid:aa5552952a69b4245a9aa9a05114257a
+
+# AddPathPoint()
++ [Sirenix.OdinInspector.ButtonAttribute]
+	drawResult = True
+	drawResultIsSet = True
+
+# CollectPointsFromChildren()
++ [Sirenix.OdinInspector.ButtonAttribute]
+	drawResult = True
+	drawResultIsSet = True
+
+# points
++ [Sirenix.OdinInspector.InfoBoxAttribute]
+	Message = "A simple path made up of an array of points."
