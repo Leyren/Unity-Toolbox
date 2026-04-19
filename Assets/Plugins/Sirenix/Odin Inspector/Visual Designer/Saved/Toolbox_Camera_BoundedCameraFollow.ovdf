@@ -1,0 +1,9 @@
+OVDF v1.1
+Toolbox.Camera.BoundedCameraFollow, Assembly-CSharp
+MetaGuid:4eb5a98a8da045b58d488f56ece6864d
+
+# targetCamera
++ [Sirenix.OdinInspector.RequiredAttribute]
+
+# target
++ [Sirenix.OdinInspector.RequiredAttribute]

@@ -9,17 +9,11 @@ namespace Toolbox.DataStructures
 {
     public sealed class Path : MonoBehaviour
     {
-        #region Serialized Fields
-
         [SerializeField]
         private Transform[] points = Array.Empty<Transform>();
 
         [SerializeField]
         private bool isClosed;
-
-        #endregion
-
-        #region Properties
 
         /// <summary>
         ///     A path is considered valid if it has at least 1 segment (meaning at least 2 points)
@@ -35,8 +29,6 @@ namespace Toolbox.DataStructures
         ///     The amount of points making up the path
         /// </summary>
         public int PointCount => points?.Length ?? 0;
-
-        #endregion
 
         #region Public API
 

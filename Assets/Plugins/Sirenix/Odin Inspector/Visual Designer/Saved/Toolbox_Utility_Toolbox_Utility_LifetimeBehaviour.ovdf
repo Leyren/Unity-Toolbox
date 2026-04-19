@@ -1,0 +1,6 @@
+OVDF v1.1
+Toolbox.Utility.Toolbox.Utility.LifetimeBehaviour, Assembly-CSharp
+MetaGuid:8d0be17ec5f74079a0b915cc6d686bda
+
+# targetObject
++ [Sirenix.OdinInspector.RequiredAttribute]
